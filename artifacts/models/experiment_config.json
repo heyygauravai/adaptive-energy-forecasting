@@ -1,0 +1,21 @@
+{
+    "training_period": "2019-2023",
+    "validation_period": "2024",
+    "evaluation_period": "2025",
+    "timezone": "Europe/London",
+    "forecast_issue_time": "18:00 previous day",
+    "forecast_issue_provisional": true,
+    "assumed_publication_delay_minutes": 45,
+    "lstm_lookback": 336,
+    "lstm_max_output": 50,
+    "xgboost_features": [
+        "hour",
+        "minute",
+        "day_of_week",
+        "month",
+        "is_weekend",
+        "lag_recent_same_time",
+        "lag_periods",
+        "lag_336"
+    ]
+}
